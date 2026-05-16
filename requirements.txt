@@ -1,0 +1,16 @@
+streamlit
+fastembed
+numpy
+pandas
+aiohttp
+tenacity
+matplotlib
+requests
+pyyaml
+tqdm
+snowflake-connector-python
+spacy==3.8.13
+lemminflect==0.2.3
+inflect==7.5.0
+pyspellchecker==0.8.1
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
